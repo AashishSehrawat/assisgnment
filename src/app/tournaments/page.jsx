@@ -16,14 +16,15 @@ const Tournaments = () => {
     }, [])
 
     return (
-        <div>
+        <div className='flex flex-col gap-4'>
             <h2 className='text-2xl font-bold'>Tournaments</h2>
-            {/* {tournaments.map((item) => (
-                <div key={item.id}>
-                    <h2>{item.name}</h2>
-                    <p>{item.description}</p>
+            {tournaments.map((item) => (
+                <div key={item.id} className='w-[500px] rounded-lg shadow-lg'>
+                    <h2>Full Name: {item.fullName}</h2>
+                    <p>Total Players: {item.nbPlayers}</p>
+                    <p>Starts At: {item.startsAt}</p>
                 </div>
-            ))} */}
+            ))}
         </div>
     )
 }
